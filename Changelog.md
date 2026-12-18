@@ -1,6 +1,5 @@
 # Change history
 
-* **Version 1.1.3.0 (2026-12-18)** : Updated the NuGet packages and moved to Net 11.0.
 * **Version 1.1.2.0 (2026-12-18)** : Updated the NuGet packages and moved to Net 11.0.
 * **Version 1.1.1.0 (2026-08-11)** : Updated NuGet packages, publish the setup content self contained, fixed the silently swallowed initialization error, the language is now taken from the user interface language of Windows, fixed the encoding of the setup script.
 * **Version 1.1.0.0 (2026-08-09)** : Moved to Net10.0, removed the EmguCV dependency and read the camera usage from the capability access data of Windows instead, fixed the notifications not being shown, updated NuGet packages.
