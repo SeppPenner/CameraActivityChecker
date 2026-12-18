@@ -2,7 +2,7 @@
 
 ## What this is
 
-CameraActivityChecker is a Windows only background application (`WinExe`, `net10.0-windows`) that
+CameraActivityChecker is a Windows only background application (`WinExe`, `net11.0-windows`) that
 tells the user when a camera is switched on or off. There is no window and no tray icon, the
 application talks to the user through its own notification popups only.
 
